@@ -12,9 +12,9 @@ Chef de projet EDI & facturation électronique. Je fais circuler les factures en
 
 | Projet | Ce que ça fait |
 |---|---|
+| [**facture-check**](https://github.com/Benalgodev/facture-check) · [essayer](https://benalgodev.github.io/facture-check/) | Montre pourquoi une facture serait rejetée, la répare et rend le fichier corrigé. Règles officielles EN 16931 exécutées dans le navigateur |
 | [integration-playbook](https://github.com/Benalgodev/integration-playbook) | Dossier d'un projet de raccordement fictif à une plateforme agréée : cadrage, cartographie des flux, mapping, TVA (en cours) |
 | [einvoice-core](https://github.com/Benalgodev/einvoice-core) | Bibliothèque Python : modèle EN 16931, totaux et TVA, lecture et écriture UBL et CII, lecture Factur-X, contrôle par les Schematron officiels |
-| [facture-check](https://github.com/Benalgodev/facture-check) | Contrôle d'une facture UBL dans le navigateur, sans envoi de données : totaux, TVA, règles BR (CII et Factur-X à venir) |
 | [edi-bridge](https://github.com/Benalgodev/edi-bridge) | Convertisseur EDIFACT INVOIC vers EN 16931 : analyse des messages et modèle en place, mapping en cours |
 | [annuaire-pa-watch](https://github.com/Benalgodev/annuaire-pa-watch) | Veille hebdomadaire des listes officielles de plateformes agréées, avec historique des changements |
 
