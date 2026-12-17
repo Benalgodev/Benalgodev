@@ -12,8 +12,11 @@ Chef de projet EDI & facturation électronique. Je fais circuler les factures en
 
 | Projet | Ce que ça fait |
 |---|---|
-| [einvoice-core](https://github.com/Benalgodev/einvoice-core) | Bibliothèque Python : modèle EN 16931, calculs de totaux et de TVA, lecture/écriture UBL et CII |
-| [annuaire-pa-watch](https://github.com/Benalgodev/annuaire-pa-watch) | Veille automatique de la liste officielle des plateformes agréées, avec historique des changements |
+| [integration-playbook](https://github.com/Benalgodev/integration-playbook) | Dossier d'un projet de raccordement fictif à une plateforme agréée : cadrage, cartographie des flux, mapping, TVA (en cours) |
+| [einvoice-core](https://github.com/Benalgodev/einvoice-core) | Bibliothèque Python : modèle EN 16931, totaux et TVA, lecture et écriture UBL et CII, lecture Factur-X, contrôle par les Schematron officiels |
+| [facture-check](https://github.com/Benalgodev/facture-check) | Contrôle d'une facture UBL dans le navigateur, sans envoi de données : totaux, TVA, règles BR (CII et Factur-X à venir) |
+| [edi-bridge](https://github.com/Benalgodev/edi-bridge) | Convertisseur EDIFACT INVOIC vers EN 16931 : analyse des messages et modèle en place, mapping en cours |
+| [annuaire-pa-watch](https://github.com/Benalgodev/annuaire-pa-watch) | Veille hebdomadaire des listes officielles de plateformes agréées, avec historique des changements |
 
 **Outils** : Python · SQL · XML/XSLT/Schematron · EDIFACT · SAP IDoc · Java · TypeScript · GitHub Actions · Docker
 
