@@ -2,7 +2,7 @@
 
 **Intégration ERP et EDI.** Je fais circuler les factures entre un ERP, des plateformes et des clients, et je trouve où ça casse quand elles n'arrivent pas.
 
-Chef de projet EDI en alternance dans un grand groupe, étudiant en systèmes d'information, licence d'informatique.
+
 
 <table>
 <tr>
